@@ -53,3 +53,11 @@
 .brand .brand-mark{width:31px;height:31px;object-fit:contain}
 .brand .brand-wordmark{width:92px;height:22px;object-fit:contain;filter:none}
 .footer-watermark img.footer-watermark-wordmark{width:min(820px,92vw);height:auto;opacity:.72;filter:drop-shadow(0 0 20px rgba(118,245,0,.16));transform:translateY(25%)}
+
+/* Responsive homepage artwork: transparent assets inherit the site’s dark, lime-accented palette. */
+.showcase-visual{height:475px;min-width:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(118,245,0,.055),transparent 62%)}
+.showcase-visual img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 42px rgba(0,0,0,.3))}
+.ecosystem-map.ecosystem-map--image{height:auto;min-height:0;aspect-ratio:1500 / 1280;display:flex;align-items:center;justify-content:center;overflow:visible;border:0;background:none}
+.ecosystem-map.ecosystem-map--image::before{display:none}
+.ecosystem-map-image{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:800px){.showcase-visual{height:340px;order:2}.showcase-visual img{max-height:100%}.ecosystem-map.ecosystem-map--image{width:100%}}
